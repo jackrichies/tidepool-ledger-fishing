@@ -1,8 +1,8 @@
 # Tidepool Ledger
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best%20fishing%20game-7b2cbf)](https://make.fun/bounty/best-fishing-game-20261213-1200)
-[![play in browser](https://img.shields.io/badge/play-static%20HTML%20%2B%20canvas-b8e62e)](https://make.fun/bounty/best-fishing-game-20261213-1200)
-[![license MIT](https://img.shields.io/badge/license-MIT-ff7a59)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/jackrichies/tidepool-ledger-fishing/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/jackrichies/tidepool-ledger-fishing/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 A dawn fishing game about reading the tide. You are the tidepool keeper:
 every cast drops the tide one layer — **SURFACE → REEF → WRECK → ABYSS** —
